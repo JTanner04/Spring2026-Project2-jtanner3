@@ -1,0 +1,55 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Midnight Mapper Search</title>
+
+    <link rel="stylesheet"
+          href="https://code.jquery.com/ui/1.13.3/themes/base/jquery-ui.min.css"
+          integrity="sha384-/sabCyiqgk1iEAFRWfrrAxK3GOpHCGe5cImfsl4N9OuY5ye83XpTAmFnMA27d7xw"
+          crossorigin="anonymous" />
+
+    <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+    <header class="topbar">
+        <h1 id="brand" title="Click to change the vibe">
+            Midnight Mapper Search
+        </h1>
+        <p class="tagline">“Click The Title For a Surprise!”</p>
+    </header>
+
+    <main class="container">
+        <section class="searchCard">
+            <label for="query" class="label">Search the web</label>
+
+            <div class="row">
+                <input id="query" type="text" placeholder="Try: haunted castles in Alabama" />
+                <button id="searchBtn" type="button">Search</button>
+                <button id="luckyBtn" type="button">I’m Feeling Lucky</button>
+            </div>
+
+            <div class="row">
+                <button id="timeBtn" type="button">Show Current Time</button>
+            </div>
+
+            <div id="searchResults"></div>
+
+            <div id="time"></div>
+        </section>
+    </main>
+
+    <script src="https://code.jquery.com/jquery-3.5.1.min.js"
+            integrity="sha384-ZvpUoO/+PpLXR1lu4jmpXWu80pZlYUAfxl5NsBMWOEPSjUn/6Z/hRTt8+pR6L4N2"
+            crossorigin="anonymous">
+    </script>
+
+    <script src="https://code.jquery.com/ui/1.13.3/jquery-ui.min.js"
+            integrity="sha384-oVpH0DXO9nadZxTmPSQo3YwWqfN/Up9aRDHCxLrw8A2LjkFNcM/XILw4KGMaL95z"
+            crossorigin="anonymous">
+    </script>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
